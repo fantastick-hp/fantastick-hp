@@ -53,7 +53,7 @@ const SITE_CONTENT = {
     seniorEntry: 4000       // SticKING シニア・フリー部門 出場料
   },
   ticketFormUrl: "https://docs.google.com/forms/d/1BnvnNvY8ARONMXW4JUH20cIWFjmRhNRBeaf7ku_ckaM/viewform",   // イベント参加申込フォームのURL（空なら「準備中」表示）
-  entryFormUrl: "https://docs.google.com/forms/d/11isWfYmHvszsqupVSxYhQuY1T5E0Q3VHbSPjKQbAq1s/viewform",    // SticKINGエントリーフォームのURL（空なら「準備中」表示）
+  entryFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdTc5-ufuFD2SAOY4vGkDzmtj8G1j_hS2XzA6wNOscMt74pBg/viewform",    // SticKINGエントリーフォーム（二次抽選）のURL（空なら「準備中」表示）
 
   // ---- 当日タイムテーブル ----
   programConfirmed: false,   // タイムテーブルが決まったら true に（false の間は「準備中」表示で、下の programFlow は表示されません）
